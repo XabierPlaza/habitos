@@ -6,21 +6,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hábitos</title>
 <meta name="description" content="Rastreador de hábitos: marca cada día y mira tu progreso del mes.">
-<meta name="theme-color" content="#07090e">
+<meta name="theme-color" content="#fbfaf5">
 <script src="tema.js"></script>  <!-- antes de pintar: el tema elegido -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Hábitos">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="iconos/favicon-32.png" type="image/png" sizes="32x32">
-  <script type="module" crossorigin src="./assets/index-CzEQUVT8.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B4IUQVu-.css">
+  <script type="module" crossorigin src="./assets/index-DN1O4aGo.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xrA-8q3A.css">
 </head>
 <body>
+<!-- trama de rayas que usan los dibujos (anillo, garabatos); el color lo da la tinta del tema -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;color:var(--tinta)"><defs><pattern id="hach" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="currentColor" stroke-width="1.5"/></pattern></defs></svg>
+<div class="deco" id="deco" aria-hidden="true"></div>
 <nav class="barra" aria-label="Navegación">
   <div class="barra-in">
     <button type="button" class="barra-btn" data-act="vista" data-v="hoy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.8 2.8L16.2 9"/></svg><span>Hoy</span></button>

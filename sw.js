@@ -1,8 +1,8 @@
 /* Funcionamiento sin conexión. Guarda en caché los archivos de la app (no los datos: están en IndexedDB).
  * Lo guardado se sirve al instante; cada publicación trae su versión y se baja entera antes de sustituir a la anterior.
  * VERSION y APP los rellenará el script de publicación (por ahora, valores de desarrollo). */
-const VERSION = "habitos-20261216-1450";
-const APP = ["./","assets/index-B4IUQVu-.css","assets/index-CzEQUVT8.js","assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2","assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2","assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2","favicon.ico","iconos/apple-touch-icon.png","iconos/favicon-16.png","iconos/favicon-32.png","iconos/favicon-48.png","iconos/favicon.svg","iconos/icon-192.png","iconos/icon-512.png","iconos/icon-maskable-512.png","index.html","manifest.webmanifest","tema.js"];
+const VERSION = "habitos-20261216-1546";
+const APP = ["./","assets/caveat-cyrillic-ext-wght-normal-DiMfzA-V.woff2","assets/caveat-cyrillic-wght-normal-D5lnP6kL.woff2","assets/caveat-latin-ext-wght-normal-Byk3UhVp.woff2","assets/caveat-latin-wght-normal-C1hSzPvX.woff2","assets/index-DN1O4aGo.js","assets/index-xrA-8q3A.css","assets/patrick-hand-latin-400-normal-B7HHA2Vw.woff2","assets/patrick-hand-latin-400-normal-Df9_VoRQ.woff","assets/patrick-hand-latin-ext-400-normal-C2ywpnn3.woff","assets/patrick-hand-latin-ext-400-normal-Dno5CMlI.woff2","assets/patrick-hand-vietnamese-400-normal-65jA92mZ.woff2","assets/patrick-hand-vietnamese-400-normal-CZjY324Y.woff","favicon.ico","iconos/apple-touch-icon.png","iconos/favicon-16.png","iconos/favicon-32.png","iconos/favicon-48.png","iconos/favicon.svg","iconos/icon-192.png","iconos/icon-512.png","iconos/icon-maskable-512.png","index.html","manifest.webmanifest","tema.js"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(APP.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
