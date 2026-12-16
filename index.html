@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hábitos</title>
+<meta name="description" content="Rastreador de hábitos: marca cada día y mira tu progreso del mes.">
+<meta name="theme-color" content="#07090e">
+<script src="tema.js"></script>  <!-- antes de pintar: el tema elegido -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hábitos">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="iconos/favicon-32.png" type="image/png" sizes="32x32">
+  <script type="module" crossorigin src="./assets/index-CzEQUVT8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B4IUQVu-.css">
+</head>
+<body>
+<nav class="barra" aria-label="Navegación">
+  <div class="barra-in">
+    <button type="button" class="barra-btn" data-act="vista" data-v="hoy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.8 2.8L16.2 9"/></svg><span>Hoy</span></button>
+    <button type="button" class="barra-btn" data-act="vista" data-v="mes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Mes</span></button>
+    <button type="button" class="barra-btn" data-act="vista" data-v="habitos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></svg><span>Hábitos</span></button>
+    <button type="button" class="barra-btn" data-act="vista" data-v="ajustes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Ajustes</span></button>
+  </div>
+</nav>
+<main class="app" id="app"></main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+</body>
+</html>
